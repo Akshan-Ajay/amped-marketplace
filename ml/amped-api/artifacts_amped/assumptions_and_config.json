@@ -1,0 +1,80 @@
+{
+  "config": {
+    "WINDOW_START": "2017-01-01",
+    "WINDOW_END": "2017-08-15",
+    "N_STORES": 8,
+    "N_SERIES": 1500,
+    "MIN_TRAIN_ACTIVE_DAYS": 20,
+    "TEST_DAYS": 28,
+    "VAL_DAYS": 21,
+    "SEQ_LEN": 28,
+    "LGB_TUNE_TRIALS": 8,
+    "LGB_MAX_TREES": 600,
+    "DL_EPOCHS": 15,
+    "DL_PATIENCE": 4,
+    "DL_BATCH": 1024,
+    "DL_HIDDEN": 64,
+    "N_TRAIN_BATCH": 24000,
+    "N_VAL_BATCH": 6000,
+    "N_TEST_BATCH": 9000,
+    "SPOIL_WASTE_THRESHOLD": 0.2,
+    "N_ROUNDS": 12,
+    "SYN_STORES": 6,
+    "SYN_ITEMS": 150,
+    "SYN_DAYS": 227
+  },
+  "using_synthetic_standin": false,
+  "calibration_stats": {
+    "mean_daily_units": 18.358634527598333,
+    "median_series_mean": 11.358878309484076,
+    "zero_sales_rate": 0.07410029498525074,
+    "weekly_index": [
+      0.914,
+      0.865,
+      1.081,
+      0.739,
+      0.994,
+      1.134,
+      1.272
+    ],
+    "promo_share": 0.14916814159292036,
+    "promo_uplift_median": 1.4225327812284334,
+    "series_cv_median": 0.5941999533582883
+  },
+  "fam_elasticity_true": {
+    "BREAD/BAKERY": 1.7336073784046309,
+    "DAIRY": 1.7837095195505088,
+    "DELI": 1.3421451885823101,
+    "EGGS": 1.1130234168708184,
+    "MEATS": 1.381359327090487,
+    "POULTRY": 1.23769143689258,
+    "PREPARED FOODS": 2.06725572507058,
+    "PRODUCE": 2.037718646902308,
+    "SEAFOOD": 1.076466226539211
+  },
+  "fam_cogs_ratio": {
+    "BREAD/BAKERY": 0.7394819045983952,
+    "DAIRY": 0.7799847960460577,
+    "DELI": 0.5500239290116598,
+    "EGGS": 0.7609585239526677,
+    "MEATS": 0.7791897728019296,
+    "POULTRY": 0.6324679202330604,
+    "PREPARED FOODS": 0.763547937884674,
+    "PRODUCE": 0.6853347493490662,
+    "SEAFOOD": 0.6724757746128674
+  },
+  "store_min_margin": {
+    "5": 0.0,
+    "22": 0.05,
+    "23": 0.0,
+    "33": 0.05,
+    "38": 0.0,
+    "45": 0.0,
+    "53": 0.05,
+    "54": 0.05
+  },
+  "chosen_w0": 5.0,
+  "chosen_gamma": 1.0,
+  "selected_forecaster": "Hybrid: LightGBM blend + DL ensemble (w_GB=0.40)",
+  "selected_spoilage_model": "Deep learning: MLP"
+}

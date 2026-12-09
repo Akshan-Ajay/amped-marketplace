@@ -1,0 +1,14 @@
+Objective,Achieved,Status
+Forecast beats seasonal-naive benchmark,33.17% vs 44.46%,MET
+Forecast WMAPE <= 20 % (store-item-day),33.17%,NOT MET
+"Forecast WMAPE <= 20 % (item-day, all sellers)",24.11%,NOT MET
+"Forecast WMAPE <= 20 % (item-week, all sellers)",10.47%,MET
+Waste >= 20 % lower than the fixed time-discount rule (proposal baseline),-3.8%,NOT MET
+Waste >= 20 % lower than the same rule clamped to the floor,11.6%,NOT MET
+Net profit not lower than the fixed time-discount rule,+174396,MET
+Net profit not lower than the floor-clamped rule,+154453,MET
+100 % guardrail safety (no batch below floor),100.00%,MET
+Feedback learning lowers regret vs the no-feedback ablation,149003 vs 199564,MET
+Elasticity estimator recovers known elasticities (controlled test),max error 0.06,MET
+Weekly retraining improves forecast (> 0.05 pp),+0.30 pp,MET
+Spoilage ML beats rule-based formula (test F1),0.796 vs 0.755,MET
